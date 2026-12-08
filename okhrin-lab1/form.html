@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Охрін Олег">
+    <title>Запропонувати місто</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Запропонувати місто</h1>
+        <nav>
+            <a href="index.html">← Повернутися на головну</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <p>Яке місто, на твою думку, має доповнити цей список? Заповни форму нижче.</p>
+            
+            <form action="#" method="GET">
+                <div>
+                    <label for="userName">Ваше ім'я:</label>
+                    <input type="text" id="userName" name="userName" required>
+                </div>
+
+                <div>
+                    <label for="proposedCity">Назва міста:</label>
+                    <input type="text" id="proposedCity" name="proposedCity" required>
+                </div>
+
+                <div>
+                    <label for="region">Регіон:</label>
+                    <select id="region" name="region">
+                        <option value="west">Західна Україна</option>
+                        <option value="center">Центральна Україна</option>
+                        <option value="east">Східна Україна</option>
+                        <option value="south">Південна Україна</option>
+                        <option value="north">Північна Україна</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="reason">Головна причина відвідати (чому саме воно?):</label>
+                    <textarea id="reason" name="reason" rows="5" required></textarea>
+                </div>
+
+                <button type="submit">Надіслати пропозицію</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Охрін Олег. Усі права захищено.</p>
+    </footer>
+</body>
+</html>
