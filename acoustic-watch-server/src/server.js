@@ -9,7 +9,7 @@ app.use(express.json());
 // Головний маршрут
 app.get('/', (req, res) => {
   res.json({
-    message: 'Acoustic Watch API is running',
+    message: 'Acoustic Watch API is running — lab 10 completed',
     author: 'Охрін Олег',
     group: 'КН-42'
   });
